@@ -11,8 +11,6 @@ class wall {
         const vec2& b() const {return b_;}
         const vec2& normal() const {return n_;}
 
-
-
         bool intersect(const ray& r, double& t) const {
             constexpr double eps = 1e-8;
             vec2 s = b_ - a_;
@@ -36,5 +34,42 @@ class wall {
 };
 
 
-class liste
+class listener {
+    private:
+        vec2 c_;
+        double r_;
+
+    public:
+
+        listener() : c_(vec2{0,0}), r_(1.0) {}
+        listener(const vec2& center, const double& radius) : c_(center), r_(radius) {}
+        const vec2& c() const {return c_;}
+        double r() const {return r_;}
+
+
+        bool intersect(const ray& r, double& t) const {
+            constexpr double eps = 1e-8;
+            vec2 P = r.origin();
+            vec2 d = r.direction();
+            vec2 oc = P - c_;
+            double a = 1.0; //Directions of ray is normalised so dot(d,d) = 1;
+            double b = 2*dot(oc, d);
+            double c = oc.length_squared() - r_*r_;
+            double discriminant = b*b - 4*a*c;
+            double delta, t1, t2;
+            
+            if(discriminant < 0) return false;
+            delta = std::sqrt(discriminant);
+            
+            t1 = (-b - delta)/(a+a);
+            if(t1 > eps) {t = t1; return true;}
+            t2 = (-b + delta)/(a+a);
+            if(t2 > eps) {t = t2; return true;}
+            return false;
+
+        }
+      
+};
+
+
 #endif

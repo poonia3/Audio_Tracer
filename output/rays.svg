@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="680">
+  <rect width="100%" height="100%" fill="white" />
+  <polyline points="180,340 819.992,340 20.008,340 819.992,340 20.008,340 819.992,340 " fill="none" stroke="orange" stroke-width="1" stroke-opacity="0.7" />
+  <polyline points="180,340 819.992,132.051 475.133,20.008 20.008,167.89 819.992,427.823 105.424,659.992 " fill="none" stroke="orange" stroke-width="1" stroke-opacity="0.7" />
+  <polyline points="180,340 620.442,20.008 819.992,164.995 138.676,659.992 20.008,573.769 782.205,20.008 " fill="none" stroke="orange" stroke-width="1" stroke-opacity="0.7" />
+  <polyline points="180,340 412.494,20.008 819.992,580.892 762.517,659.992 297.536,20.008 20.008,402.003 " fill="none" stroke="orange" stroke-width="1" stroke-opacity="0.7" />
+  <polyline points="180,340 283.974,20.008 491.92,659.992 699.866,20.008 819.992,389.741 732.18,659.992 " fill="none" stroke="orange" stroke-width="1" stroke-opacity="0.7" />
+  <polyline points="180,340 180,20.008 180,659.992 180,20.008 180,659.992 180,20.008 " fill="none" stroke="orange" stroke-width="1" stroke-opacity="0.7" />
+  <polyline points="180,340 76.0257,20.008 20.008,192.437 171.928,659.992 379.874,20.008 587.82,659.992 " fill="none" stroke="orange" stroke-width="1" stroke-opacity="0.7" />
+  <polyline points="180,340 20.008,119.779 92.5016,20.008 557.483,659.992 819.992,298.668 617.528,20.008 " fill="none" stroke="orange" stroke-width="1" stroke-opacity="0.7" />
+  <polyline points="180,340 20.008,223.753 300.45,20.008 819.992,397.483 458.668,659.992 20.008,341.281 " fill="none" stroke="orange" stroke-width="1" stroke-opacity="0.7" />
+  <polyline points="180,340 20.008,288.013 819.992,28.0797 795.125,20.008 20.008,271.861 819.992,531.795 " fill="none" stroke="orange" stroke-width="1" stroke-opacity="0.7" />
+  <polyline points="180,340 20.008,340 819.992,340 20.008,340 819.992,340 20.008,340 " fill="none" stroke="orange" stroke-width="1" stroke-opacity="0.7" />
+  <polyline points="180,340 20.008,391.987 819.992,651.92 795.125,659.992 20.008,408.139 819.992,148.205 " fill="none" stroke="orange" stroke-width="1" stroke-opacity="0.7" />
+  <polyline points="180,340 20.008,456.247 300.45,659.992 819.992,282.517 458.668,20.008 20.008,338.719 " fill="none" stroke="orange" stroke-width="1" stroke-opacity="0.7" />
+  <polyline points="180,340 20.008,560.221 92.5016,659.992 557.483,20.008 819.992,381.332 617.528,659.992 " fill="none" stroke="orange" stroke-width="1" stroke-opacity="0.7" />
+  <polyline points="180,340 76.0257,659.992 20.008,487.563 171.928,20.008 379.874,659.992 587.82,20.008 " fill="none" stroke="orange" stroke-width="1" stroke-opacity="0.7" />
+  <polyline points="180,340 180,659.992 180,20.008 180,659.992 180,20.008 180,659.992 " fill="none" stroke="orange" stroke-width="1" stroke-opacity="0.7" />
+  <polyline points="180,340 283.974,659.992 491.92,20.008 699.866,659.992 819.992,290.259 732.18,20.008 " fill="none" stroke="orange" stroke-width="1" stroke-opacity="0.7" />
+  <polyline points="180,340 412.494,659.992 819.992,99.1076 762.517,20.008 297.536,659.992 20.008,277.997 " fill="none" stroke="orange" stroke-width="1" stroke-opacity="0.7" />
+  <polyline points="180,340 620.442,659.992 819.992,515.005 138.676,20.008 20.008,106.231 782.205,659.992 " fill="none" stroke="orange" stroke-width="1" stroke-opacity="0.7" />
+  <polyline points="180,340 819.992,547.949 475.133,659.992 20.008,512.11 819.992,252.177 105.424,20.008 " fill="none" stroke="orange" stroke-width="1" stroke-opacity="0.7" />
+  <line x1="20" y1="660" x2="820" y2="660" stroke="black" stroke-width="3" />
+  <line x1="820" y1="660" x2="820" y2="20" stroke="black" stroke-width="3" />
+  <line x1="820" y1="20" x2="20" y2="20" stroke="black" stroke-width="3" />
+  <line x1="20" y1="20" x2="20" y2="660" stroke="black" stroke-width="3" />
+  <circle cx="660" cy="340" r="20" fill="cyan" fill-opacity="0.25" stroke="blue" stroke-width="2" />
+  <circle cx="180" cy="340" r="5" fill="red" />
+</svg>
