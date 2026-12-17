@@ -24,7 +24,7 @@ int main(){
         vec2 src_cast = source;
         vec2 dir_cast = vec2{std::cos(theta),std::sin(theta)};
         std::vector<vec2> current_path;
-        if(i%5 == 0) { current_path.push_back(src_cast); }
+        current_path.push_back(src_cast);
         while (bounce < 5){
             ray cast(src_cast, dir_cast);
             vec2 facing_normal;
@@ -50,9 +50,7 @@ int main(){
             src_cast = cast.at(t_closest) + 1e-4*facing_normal;
             dir_cast = reflect_normal(dir_cast, facing_normal);
             bounce++;
-            if(i%5 == 0) { 
-                current_path.push_back(cast.at(t_closest)); 
-            }
+            current_path.push_back(cast.at(t_closest)); 
         }
         if(i%5 == 0){
             paths.push_back(current_path);

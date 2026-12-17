@@ -31,14 +31,18 @@ inline void write_svg(const std::string& filename,
         << "\" height=\"" << height << "\">\n";
     out << "  <rect width=\"100%\" height=\"100%\" fill=\"white\" />\n";
 
-    // Draw traced ray paths
-    for (const auto& path : paths) {
+    // Draw traced ray paths (rainbow by launch angle)
+    for (size_t i = 0; i < paths.size(); ++i) {
+        const auto& path = paths[i];
         if (path.empty()) continue;
+
+        double hue = 360.0 * static_cast<double>(i) / paths.size();
         out << "  <polyline points=\"";
         for (const auto& p : path) {
             out << to_x(p.x()) << "," << to_y(p.y()) << " ";
         }
-        out << "\" fill=\"none\" stroke=\"orange\" stroke-width=\"1\" stroke-opacity=\"0.7\" />\n";
+        out << "\" fill=\"none\" stroke=\"hsl(" << hue
+            << ", 85%, 50%)\" stroke-width=\"1.2\" stroke-opacity=\"0.75\" />\n";
     }
 
     // Draw room walls
