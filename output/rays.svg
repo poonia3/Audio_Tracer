@@ -1,25 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="680">
   <rect width="100%" height="100%" fill="white" />
-  <polyline points="180,340 820,340 20,340 820,340 20,340 820,340 " fill="none" stroke="hsl(0, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
-  <polyline points="180,340 820,132.051 475.133,20 20,167.89 820,427.823 105.424,660 " fill="none" stroke="hsl(18, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
-  <polyline points="180,340 620.442,20 820,164.995 138.676,660 20,573.769 782.205,20 " fill="none" stroke="hsl(36, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
-  <polyline points="180,340 412.494,20 820,580.892 762.517,660 297.536,20 20,402.003 " fill="none" stroke="hsl(54, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
-  <polyline points="180,340 283.974,20 491.92,660 699.866,20 820,389.741 732.18,660 " fill="none" stroke="hsl(72, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
-  <polyline points="180,340 180,20 180,660 180,20 180,660 180,20 " fill="none" stroke="hsl(90, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
-  <polyline points="180,340 76.0257,20 20,192.437 171.928,660 379.874,20 587.82,660 " fill="none" stroke="hsl(108, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
-  <polyline points="180,340 20,119.779 92.5016,20 557.483,660 820,298.668 617.528,20 " fill="none" stroke="hsl(126, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
-  <polyline points="180,340 20,223.753 300.45,20 820,397.483 458.668,660 20,341.281 " fill="none" stroke="hsl(144, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
-  <polyline points="180,340 20,288.013 820,28.0797 795.125,20 20,271.861 820,531.795 " fill="none" stroke="hsl(162, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
-  <polyline points="180,340 20,340 820,340 20,340 820,340 20,340 " fill="none" stroke="hsl(180, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
-  <polyline points="180,340 20,391.987 820,651.92 795.125,660 20,408.139 820,148.205 " fill="none" stroke="hsl(198, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
-  <polyline points="180,340 20,456.247 300.45,660 820,282.517 458.668,20 20,338.719 " fill="none" stroke="hsl(216, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
-  <polyline points="180,340 20,560.221 92.5016,660 557.483,20 820,381.332 617.528,660 " fill="none" stroke="hsl(234, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
-  <polyline points="180,340 76.0257,660 20,487.563 171.928,20 379.874,660 587.82,20 " fill="none" stroke="hsl(252, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
-  <polyline points="180,340 180,660 180,20 180,660 180,20 180,660 " fill="none" stroke="hsl(270, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
-  <polyline points="180,340 283.974,660 491.92,20 699.866,660 820,290.259 732.18,20 " fill="none" stroke="hsl(288, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
-  <polyline points="180,340 412.494,660 820,99.1076 762.517,20 297.536,660 20,277.997 " fill="none" stroke="hsl(306, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
-  <polyline points="180,340 620.442,660 820,515.005 138.676,20 20,106.231 782.205,660 " fill="none" stroke="hsl(324, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
-  <polyline points="180,340 820,547.949 475.133,660 20,512.11 820,252.177 105.424,20 " fill="none" stroke="hsl(342, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
+  <polyline points="180,340 820,340 20,340 820,340 20,340 820,340 20,340 820,340 20,340 820,340 20,340 820,340 20,340 820,340 20,340 820,340 20,340 820,340 20,340 820,340 20,340 " fill="none" stroke="hsl(0, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
+  <polyline points="180,340 283.974,20 491.92,660 699.866,20 820,389.741 732.18,660 524.234,20 316.288,660 108.342,20 20,291.896 139.612,660 347.558,20 555.504,660 763.45,20 820,194.05 668.596,660 460.65,20 252.704,660 44.7576,20 20,96.2041 203.196,660 " fill="none" stroke="hsl(72, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
+  <polyline points="180,340 20,223.753 300.45,20 820,397.483 458.668,660 20,341.281 462.213,20 820,279.955 296.906,660 20,458.808 623.976,20 820,162.428 135.143,660 20,576.336 785.739,20 820,44.9003 20,626.128 66.6281,660 820,112.635 692.49,20 20,508.601 " fill="none" stroke="hsl(144, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
+  <polyline points="180,340 20,456.247 300.45,660 820,282.517 458.668,20 20,338.719 462.213,660 820,400.045 296.906,20 20,221.192 623.976,660 820,517.572 135.143,20 20,103.664 785.739,660 820,635.1 20,53.8715 66.6281,20 820,567.365 692.49,660 20,171.399 " fill="none" stroke="hsl(216, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
+  <polyline points="180,340 283.974,660 491.92,20 699.866,660 820,290.259 732.18,20 524.234,660 316.288,20 108.342,660 20,388.104 139.612,20 347.558,660 555.504,20 763.45,660 820,485.95 668.596,20 460.65,660 252.704,20 44.7576,660 20,583.796 203.196,20 " fill="none" stroke="hsl(288, 85%, 50%)" stroke-width="1.2" stroke-opacity="0.75" />
   <line x1="20" y1="660" x2="820" y2="660" stroke="black" stroke-width="3" />
   <line x1="820" y1="660" x2="820" y2="20" stroke="black" stroke-width="3" />
   <line x1="820" y1="20" x2="20" y2="20" stroke="black" stroke-width="3" />

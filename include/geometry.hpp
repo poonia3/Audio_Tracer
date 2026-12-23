@@ -5,11 +5,13 @@
 
 class wall {
     public:
-        wall() : a_(vec2{0,0}), b_(vec2{1,0}), n_(vec2{0,1}) {}
-        wall(const vec2& a1, const vec2& b1) : a_(a1), b_(b1), n_(unit_vector(perpendicular(b1-a1))) {}
+        wall() : a_(vec2{0,0}), b_(vec2{1,0}), n_(vec2{0,1}), r_(1) {}
+        wall(const vec2& a1, const vec2& b1) : a_(a1), b_(b1), n_(unit_vector(perpendicular(b1-a1))), r_(1) {}
+        wall(const vec2& a1, const vec2& b1, double ref) : a_(a1), b_(b1), n_(unit_vector(perpendicular(b1-a1))), r_(ref) {}
         const vec2& a() const {return a_;}
         const vec2& b() const {return b_;}
         const vec2& normal() const {return n_;}
+        double reflectivity() const {return r_;}
 
         bool intersect(const ray& r, double& t) const {
             constexpr double eps = 1e-8;
@@ -30,6 +32,7 @@ class wall {
 
     private:
         vec2 a_, b_, n_;
+        double r_;
 
 };
 
