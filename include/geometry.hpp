@@ -2,16 +2,18 @@
 #define GEOMETRY2_H
 
 #include "ray2.hpp"
+#include <array>
 
 class wall {
     public:
-        wall() : a_(vec2{0,0}), b_(vec2{1,0}), n_(vec2{0,1}), r_(1) {}
-        wall(const vec2& a1, const vec2& b1) : a_(a1), b_(b1), n_(unit_vector(perpendicular(b1-a1))), r_(1) {}
-        wall(const vec2& a1, const vec2& b1, double ref) : a_(a1), b_(b1), n_(unit_vector(perpendicular(b1-a1))), r_(ref) {}
+        wall() : a_(vec2{0,0}), b_(vec2{1,0}), n_(vec2{0,1}), ref_({1,1,1,1}) {}
+        wall(const vec2& a1, const vec2& b1) : a_(a1), b_(b1), n_(unit_vector(perpendicular(b1-a1))), ref_({1,1,1,1}) {}
+        wall(const vec2& a1, const vec2& b1, double ref) : a_(a1), b_(b1), n_(unit_vector(perpendicular(b1-a1))), ref_({ref, ref, ref, ref}) {}
+        wall(const vec2& a1, const vec2& b1,const std::array<double,4>& ref) : a_(a1), b_(b1), n_(unit_vector(perpendicular(b1-a1))), ref_(ref) {}
         const vec2& a() const {return a_;}
         const vec2& b() const {return b_;}
         const vec2& normal() const {return n_;}
-        double reflectivity() const {return r_;}
+        const std::array<double, 4>& reflectivity() const {return ref_;}
 
         bool intersect(const ray& r, double& t) const {
             constexpr double eps = 1e-8;
@@ -32,7 +34,7 @@ class wall {
 
     private:
         vec2 a_, b_, n_;
-        double r_;
+        std::array<double, 4> ref_;
 
 };
 
@@ -41,13 +43,17 @@ class listener {
     private:
         vec2 c_;
         double r_;
+        vec2 fwd_;
 
     public:
 
-        listener() : c_(vec2{0,0}), r_(1.0) {}
-        listener(const vec2& center, const double& radius) : c_(center), r_(radius) {}
+        listener() : c_(vec2{0,0}), r_(1.0), fwd_(vec2{0,1}) {}
+        listener(const vec2& center, double radius) : c_(center), r_(radius), fwd_(vec2{0,1}) {}
+        listener(const vec2& center, double radius, const vec2& fwd) : c_(center), r_(radius), fwd_(unit_vector(fwd)) {}
+
         const vec2& c() const {return c_;}
         double r() const {return r_;}
+        const vec2& fwd() const {return fwd_;}
 
 
         bool intersect(const ray& r, double& t) const {
